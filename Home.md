@@ -1,7 +1,8 @@
-TODO
+TODO in order of importance
 
-* upsert all game data
-* use correct images for dashboard and game page
+* stylize game page and add functionality for reviews
 * stylize profile page and turn edit profile into its own page
 * add reviews to profile page
 * **add search**
+* use correct images for dashboard and game page
+* upsert all game data
