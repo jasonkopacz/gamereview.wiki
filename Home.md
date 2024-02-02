@@ -5,4 +5,4 @@ TODO in order of importance
 * add reviews to profile page
 * **add search**
 * use correct images for dashboard and game page
-* upsert all game data
+* upsert all game data from Rawg
